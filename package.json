@@ -1,0 +1,26 @@
+{
+  "name": "sdfvb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   
+    "start": "nodemon src/index.js",
+    "dev":"node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thallamnithvik2900-droid/sdfvb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thallamnithvik2900-droid/sdfvb/issues"
+  },
+  "homepage": "https://github.com/thallamnithvik2900-droid/sdfvb#readme",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
